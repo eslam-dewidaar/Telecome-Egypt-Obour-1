@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e1b4b"><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>إجازات WE - عبور 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f3f9;--cd:#fff;--ln:#e2e4ef;--tx:#191a3a;--mu:#666a8a;--nv:#1e1b4b;--pr:#4b2fb0;--bl:#2563eb;--gn:#15a05a;--or:#f59e0b;--rd:#ef4444;--sh:0 1px 2px #1e1b4b12,0 8px 20px -10px #1e1b4b30}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 "IBM Plex Sans Arabic",Tajawal,"Segoe UI",system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+header{background:var(--nv);color:#fff;position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top)}
+.hb{max-width:1100px;margin:auto;display:flex;gap:12px;align-items:center;padding:12px 16px}
+.logo{background:#fff;color:var(--pr);border-radius:10px;padding:2px 11px;font-weight:700;font-size:20px}
+.hb div b{display:block;font-size:17px}.hb small{color:#b9b5ea;font-size:12px}.hb .f{flex:1}
+main{max-width:1100px;margin:auto;padding:18px 16px 40px}
+.i{flex:none;vertical-align:middle}
+.card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:16px;box-shadow:var(--sh)}
+button{font:inherit;color:var(--tx);background:#fff;border:1px solid var(--ln);border-radius:10px;padding:9px 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:background .15s,border-color .15s,transform .1s}
+button:hover{background:#f1f2fa;border-color:#c9cbe0}button:active{transform:scale(.98)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #8b9cff;outline-offset:1px}
+.bt{font-weight:600}.pr{background:var(--pr);border-color:var(--pr);color:#fff}.pr:hover{background:#3d2597;border-color:#3d2597}
+.sec{background:var(--bl);border-color:var(--bl);color:#fff}.sec:hover{background:#1d4fc4;border-color:#1d4fc4}
+.gn{background:var(--gn);border-color:var(--gn);color:#fff}.gn:hover{background:#108048}
+.hd{background:#ffffff1a;border-color:#ffffff30;color:#fff;padding:8px 10px}.hd:hover{background:#ffffff30}
+.ib{padding:7px;color:var(--mu)}.dg:hover{color:var(--rd);border-color:var(--rd)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.f{flex:1}.mu{color:var(--mu);font-size:13px}.bad{color:var(--rd)}
+input,textarea{font:inherit;width:100%;background:#fff;color:var(--tx);border:1px solid #cfd2e6;border-radius:10px;padding:10px 12px;margin:4px 0 12px}
+label{font-size:13px;font-weight:600;color:#3a3d63}
+.tb{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0}.tb .s{flex:1;min-width:200px;position:relative}.tb input{margin:0;padding-right:38px}.tb .s .i{position:absolute;right:12px;top:12px;color:var(--mu)}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.sc{padding:14px;border-top:4px solid var(--c)}.sc small{color:var(--mu);font-size:13px}.sc b{display:block;font-size:26px;line-height:1.3}.sc b span{font-size:13px;color:var(--mu);font-weight:500}
+.bar{height:6px;border-radius:6px;background:#e8e9f4;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;border-radius:6px;background:var(--c)}
+h3{margin:22px 0 12px;font-size:18px}h4{margin:0;font-size:16px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.eh{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.av{width:44px;height:44px;border-radius:50%;background:#e9e5fb;color:var(--pr);display:grid;place-items:center;font-weight:700;flex:none}
+.ph{display:flex;gap:6px;align-items:center;font-size:14px;margin-bottom:12px;color:#3a3d63}
+.bl{margin-bottom:6px;font-size:13px}.bl>div{display:flex;justify-content:space-between}
+.ch{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.ch span{font-size:12px;border-radius:20px;padding:2px 10px;background:color-mix(in srgb,var(--c) 14%,#fff);color:#222;border:1px solid color-mix(in srgb,var(--c) 40%,#fff)}
+.ch b{margin-inline-start:4px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:14px 0}.tools button{border-width:2px;justify-content:flex-start}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.mo{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.mo button{padding:6px 12px;font-size:13px}
+.cals{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;margin-top:10px}
+.cal span{font-size:12px;color:var(--mu);font-weight:600}
+.dy{padding:6px 0;min-height:46px;flex-direction:column;gap:0;font-weight:600;border-radius:9px;background:#f6f7fc;border-color:transparent}
+.dy small{font-size:9px;font-weight:600;line-height:1.1}.dy.td{border:2px solid var(--nv)}.dy.on:hover{filter:brightness(.93)}
+.pill{background:#eef0fa;border-radius:20px;padding:2px 12px;font-size:12px;display:inline-block}.ok{color:#0b7a43;background:#e4f6ec}
+.ov{position:fixed;inset:0;background:#141233a8;display:flex;align-items:center;padding:16px;z-index:9;overflow:auto;animation:fd .15s}.ov .card{width:100%;max-width:440px;margin:auto}
+@keyframes fd{from{opacity:0}}
+.er{color:var(--rd);font-size:13px;min-height:20px;margin:-4px 0 6px}
+#tt{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--nv);color:#fff;border-radius:10px;padding:10px 18px;z-index:20;font-size:14px;max-width:92vw;box-shadow:var(--sh)}#tt.e{background:#b42318}
+.em .row .f{min-width:130px}
+@media(max-width:520px){.gr,.cals{grid-template-columns:1fr}.hb small{display:none}.tb>button{flex:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="hb"><div class="logo">we</div><div class="f"><b>فرع عبور 1</b><small>نظام إدارة إجازات الموظفين • المنطقة الثانية - إدارة المبيعات</small></div><button class="hd" onclick="cfg()" aria-label="الإعدادات" title="الإعدادات"></button></div></header>
+<main id="app"></main><div id="md"></div><div id="tt" hidden></div>
+<script>
+const P={cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',edit:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/>',trash:'<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>',plus:'<path d="M12 5v14M5 12h14"/>',msg:'<path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>',phone:'<path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/>',set:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',cloud:'<path d="M18 10h-1.3A8 8 0 109 20h9a5 5 0 000-10z"/>',file:'<path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/>',back:'<path d="M9 18l6-6-6-6"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',dl:'<path d="M12 3v12M7 10l5 5 5-5M4 21h16"/>',copy:'<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>'};
+const ic=(n,s=18)=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]}</svg>`;
+/* لإرسال SMS تلقائياً: ضع هنا رابط خادمك الوسيط (Backend) الذي يحتفظ بمفاتيح Twilio أو أي مزود. لا تضع أي مفاتيح سرية في هذا الملف أبداً.
+   الخادم يستقبل POST بصيغة JSON: {to, message} ويرد بحالة 200 عند النجاح. */
+const SMS_GATEWAY='';
+const T={c:['اعتيادي','#5b4fcf','#fff'],u:['عارضة','#f59e0b','#2a1a00'],s:['مرضي','#7cc7f5','#10304a'],n:['بدون مرتب','#ef4444','#fff'],p:['إجازة وضع','#ec6aa8','#fff']};
+const O=['c','u','s','n','p'],sh=t=>({p:'وضع',n:'بدون'}[t]||T[t][0]);
+const MN='يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' ');
+const $=s=>document.querySelector(s),id=()=>Math.random().toString(36).slice(2,9);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ld=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const sv=()=>{try{localStorage.setItem('we2',JSON.stringify(S))}catch(e){}};
+const RL=i=>i==0?'مدير الفرع':i==1?'نائب مدير الفرع':'موظف';
+const OB=/^\s*عبور\s*[1١]\s*$/;
+function mk(name,c,u,code,role){return{id:id(),name,c,u,code,role,ph:'',d:{},t:Date.now()}}
+function ob(){return{id:id(),name:'عبور 1',loc:'العبور',e:Array.from({length:5},(_,i)=>mk('موظف '+(i+1),21,7,'WE-100'+(i+1),RL(i)))}}
+function init(){return{y:2027,cfg:{url:'',code:''},br:[ob()]}}
+let S=ld('we2')||init(),V={v:'b'},tool='c',RT='';
+/* إبقاء فرع عبور 1 فقط — تُحفظ نسخة من البيانات الأصلية قبل التنظيف في we2_bak */
+if(!Array.isArray(S.br))S=init();
+if(S.br.length!=1||!OB.test(S.br[0].name)){try{const raw=localStorage.getItem('we2');if(raw&&!localStorage.getItem('we2_bak'))localStorage.setItem('we2_bak',raw)}catch(e){}
+S.br=[S.br.find(b=>OB.test(b.name))||ob()]}
+S.cfg=S.cfg||{url:'',code:''};S.y=S.y||2027;sv();
+const B=()=>S.br[0],live=b=>b.e.filter(e=>!e.x);
+const use=(e,t)=>Object.entries(e.d).filter(([k,x])=>x[0]==t&&k.startsWith(S.y+'-')).length;
+const rem=e=>Math.max(0,e.c-use(e,'c'))+Math.max(0,e.u-use(e,'u'));
+function tot(es){const r={c:0,u:0,s:0,p:0,n:0};es.forEach(e=>{for(const t in r)r[t]+=use(e,t)});return r}
+const nP=p=>{let x=String(p||'').replace(/[\s\-()]/g,'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));if(x.startsWith('00'))x='+'+x.slice(2);else if(/^01\d{9}$/.test(x))x='+20'+x.slice(1);else if(/^20\d{10}$/.test(x))x='+'+x;return/^\+\d{8,15}$/.test(x)?x:''};
+const bar=(v,m,c)=>`<div class="bar" style="--c:${c}"><i style="width:${m?Math.min(100,v/m*100):0}%"></i></div>`;
+function toast(m,e){const t=$('#tt');t.textContent=m;t.className=e?'e':'';t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,4500)}
+function bal(e){const c=use(e,'c'),u=use(e,'u'),r=tot([e]);
+const row=(t,v,m)=>`<div class="bl"><div><span>${T[t][0]}</span><b class="${v>m?'bad':''}">${v} / ${m}</b></div>${bar(v,m,T[t][1])}</div>`;
+return row('c',c,e.c)+row('u',u,e.u)+`<div class="ch">${['s','n','p'].map(t=>`<span style="--c:${T[t][1]}">${T[t][0]}<b>${r[t]}</b></span>`).join('')}</div>`+(c>e.c||u>e.u?'<p class="bad" style="margin:0 0 10px;font-size:13px">تجاوز الرصيد المسموح</p>':'')}
+function cal(e,m){const first=(new Date(S.y,m,1).getDay()+1)%7,dim=new Date(S.y,m+1,0).getDate(),now=new Date().toISOString().slice(0,10);
+let h='<span>سبت</span><span>أحد</span><span>اثنين</span><span>ثلاثاء</span><span>أربعاء</span><span>خميس</span><span>جمعة</span>'+'<b></b>'.repeat(first);
+for(let d=1;d<=dim;d++){const k=`${S.y}-${String(m+1).padStart(2,0)}-${String(d).padStart(2,0)}`,x=e.d[k]&&e.d[k][0];
+h+=`<button class="dy${x?' on':''}${k==now?' td':''}" onclick="mark('${k}')" ${x?`style="background:${T[x][1]};color:${T[x][2]}"`:''}>${d}${x?`<small>${T[x][0]}</small>`:''}</button>`}return h}
+const ini=n=>String(n).trim().split(/\s+/).slice(0,2).map(w=>w[0]).join(' ');
+const phone=e=>e.ph?`<bdi dir="ltr">${esc(e.ph)}</bdi>`:'<span class="mu">لم يُسجَّل رقم موبايل</span>';
+function R(){const A=$('#app'),b=B(),es=live(b);$('header button').innerHTML=ic('set',20);
+const stat=(l,v,c,m)=>`<div class="card sc" style="--c:${c}"><small>${l}</small><b>${v}${m?` <span>/ ${m} يوم</span>`:''}</b>${m?bar(v,m,c):''}</div>`;
+if(V.v=='b'){const r=tot(es),tc=es.reduce((a,e)=>a+e.c,0),tu=es.reduce((a,e)=>a+e.u,0);
+A.innerHTML=`<div class="row"><h3 class="f" style="margin:0">لوحة فرع عبور 1 • سنة ${S.y}</h3><span class="pill ok">${S.cfg.url?'المزامنة السحابية مفعّلة':'يعمل على الجهاز (فعّل المزامنة من الإعدادات)'}</span></div>
+<div class="st" style="margin-top:14px">${stat('عدد الموظفين',es.length,'#15a05a')}${stat('اعتيادي مستنفد',r.c,T.c[1],tc)}${stat('عارضة مستنفدة',r.u,T.u[1],tu)}${stat('مرضي',r.s,T.s[1])}${stat('بدون مرتب',r.n,T.n[1])}${stat('إجازة وضع',r.p,T.p[1])}</div>
+<div class="tb"><div class="s">${ic('search',18)}<input placeholder="ابحث بالاسم أو الكود أو الوظيفة..." oninput="q(this.value)" aria-label="بحث"></div>
+<button class="pr bt" onclick="ed()">${ic('plus')} إضافة موظف</button><button class="bt" onclick="rep()">${ic('file')} تقرير الفرع</button><button class="gn bt" onclick="sync()">${ic('cloud')} حفظ ومزامنة</button></div>
+<p class="mu" id="st" style="margin:-8px 0 12px"></p>
+<div class="gr">${es.map(e=>`<article class="card em" data-s="${esc((e.name+e.code+e.role+(e.ph||'')).toLowerCase())}"><div class="eh"><span class="av">${esc(ini(e.name))}</span><div class="f"><h4>${esc(e.name)}</h4><div class="mu">${esc(e.code)} • ${esc(e.role)}</div></div><button class="ib" title="تعديل" aria-label="تعديل" onclick="ed('${e.id}')">${ic('edit')}</button><button class="ib dg" title="حذف" aria-label="حذف" onclick="rm('${e.id}')">${ic('trash')}</button></div>
+<div class="ph">${ic('phone',15)} ${phone(e)}</div>${bal(e)}
+<div class="row"><button class="pr bt f" onclick="go('e','${e.id}')">${ic('cal')} سجل الإجازات (متبقي ${rem(e)})</button><button class="sec bt f" onclick="sms('${e.id}')">${ic('msg')} إرسال رسالة SMS</button></div></article>`).join('')||'<p class="mu">لا يوجد موظفون بعد. اضغط «إضافة موظف» للبدء.</p>'}</div>`}
+else{const e=b.e.find(x=>x.id==V.e),ms=V.all?[0,1,2,3,4,5,6,7,8,9,10,11]:[V.m];
+A.innerHTML=`<button onclick="go('b')">${ic('back')} العودة إلى الفرع</button>
+<div class="card" style="margin-top:12px"><div class="eh"><span class="av">${esc(ini(e.name))}</span><div class="f"><h4>${esc(e.name)}</h4><div class="mu">${esc(e.code)} • ${esc(e.role)}</div><div class="ph" style="margin:4px 0 0">${ic('phone',15)} ${phone(e)}</div></div><button class="sec bt" onclick="sms('${e.id}')">${ic('msg')} إرسال رسالة SMS</button></div>${bal(e)}</div>
+<div class="tools">${O.map(t=>`<button onclick="tool='${t}';R()" style="--c:${T[t][1]};border-color:${tool==t?'var(--nv)':'var(--ln)'}"><span class="dot"></span>${T[t][0]}</button>`).join('')}<button onclick="tool='';R()" style="border-width:2px;border-color:${tool==''?'var(--nv)':'var(--ln)'}">مسح اليوم</button></div>
+<div class="card"><div class="row"><button class="${V.all?'pr':''}" onclick="V.all=!V.all;R()">كل شهور ${S.y}</button><button onclick="S.y--;sv();R()" aria-label="السنة السابقة">${ic('back',16)}</button><b>${S.y}</b><button onclick="S.y++;sv();R()" aria-label="السنة التالية" style="transform:scaleX(-1)">${ic('back',16)}</button></div><div class="mo">${MN.map((n,i)=>`<button class="${!V.all&&i==V.m?'pr':''}" onclick="V.all=0;V.m=${i};R()">${n}</button>`).join('')}</div></div>
+<div class="cals" style="margin-top:14px">${ms.map(m=>{const n=Object.entries(e.d).filter(([k,v])=>v[0]&&k.startsWith(S.y+'-'+String(m+1).padStart(2,0))).length;return`<div class="card"><div class="row"><b class="f">${MN[m]} ${S.y}</b><span class="pill">${n} أيام إجازة</span></div><div class="cal">${cal(e,m)}</div></div>`}).join('')}</div>`}}
+function q(v){document.querySelectorAll('[data-s]').forEach(c=>c.style.display=c.dataset.s.includes(v.toLowerCase())?'':'none')}
+function go(v,e){V={v,e,m:new Date().getMonth(),all:0};R();scrollTo(0,0)}
+function mark(k){const e=B().e.find(x=>x.id==V.e);
+if(tool&&e.d[k]&&e.d[k][0]==tool)e.d[k]=['',Date.now()];else e.d[k]=[tool,Date.now()];e.t=Date.now();sv();R()}
+function modal(h){$('#md').innerHTML=h?`<div class="ov" onclick="if(event.target==this)modal()"><div class="card" role="dialog" aria-modal="true">${h}</div></div>`:''}
+addEventListener('keydown',e=>{if(e.key=='Escape')modal()});
+function rep(){const b=B(),L=[`تقرير إجازات ${b.name} - ${S.y}`];live(b).forEach(e=>L.push(`${e.name} (${e.code}): اعتيادي ${use(e,'c')}/${e.c} | عارضة ${use(e,'u')}/${e.u} | مرضي ${use(e,'s')} | وضع ${use(e,'p')} | بدون مرتب ${use(e,'n')}`));
+const r=tot(live(b));L.push(`الإجمالي: اعتيادي ${r.c} | عارضة ${r.u} | مرضي ${r.s} | وضع ${r.p} | بدون مرتب ${r.n}`);RT=L.join('\n');
+modal(`<h3 style="margin-top:0">تقرير الفرع</h3><textarea id="rt" style="height:240px" readonly>${esc(RT)}</textarea><div class="row"><button class="f" onclick="navigator.clipboard.writeText($('#rt').value).then(()=>toast('تم نسخ التقرير'))">${ic('copy')} نسخ</button><button class="f gn" onclick="wa()">واتساب</button><button class="f" onclick="modal()">إغلاق</button></div>`);return RT}
+function wa(){open('https://wa.me/?text='+encodeURIComponent($('#rt')?$('#rt').value:RT))}
+function ed(i){const n=live(B()).length,e=i?B().e.find(x=>x.id==i):{name:'',c:21,u:7,code:'WE-'+(n+201),role:'موظف',ph:''};
+modal(`<h3 style="margin-top:0">${i?'تعديل بيانات الموظف':'إضافة موظف'}</h3><label>اسم الموظف</label><input id="n" value="${esc(e.name)}"><label>الكود</label><input id="k" value="${esc(e.code)}"><label>الوظيفة</label><input id="r" value="${esc(e.role)}"><label>رقم الموبايل</label><input id="ph" type="tel" dir="ltr" inputmode="tel" placeholder="01012345678" value="${esc(e.ph||'')}"><label>رصيد الاعتيادي في السنة</label><input id="c" type="number" min="0" value="${e.c}"><label>رصيد العارضة في السنة</label><input id="u" type="number" min="0" value="${e.u}"><div class="er" id="er"></div><div class="row"><button class="pr f" onclick="sav('${i||''}')">حفظ</button><button class="f" onclick="modal()">إلغاء</button></div>`)}
+function sav(i){const n=$('#n').value.trim(),ph=$('#ph').value.trim(),er=m=>$('#er').textContent=m;
+if(!n)return er('اكتب اسم الموظف.');if(ph&&!nP(ph))return er('رقم الموبايل غير صالح. مثال: 01012345678 أو +201012345678');
+const o={name:n,code:$('#k').value.trim(),role:$('#r').value.trim(),ph,c:+$('#c').value||0,u:+$('#u').value||0};
+if(i)Object.assign(B().e.find(x=>x.id==i),o,{t:Date.now()});else{const e=mk(n,o.c,o.u,o.code,o.role);e.ph=ph;B().e.push(e)}sv();modal();R();toast('تم حفظ بيانات الموظف')}
+function rm(i){const e=B().e.find(x=>x.id==i);if(confirm('حذف '+e.name+'؟')){e.x=1;e.t=Date.now();sv();R()}}
+function sms(i){const e=B().e.find(x=>x.id==i);
+modal(`<h3 style="margin-top:0">إرسال رسالة SMS إلى ${esc(e.name)}</h3><label>رقم الموبايل</label><input id="sp" type="tel" dir="ltr" inputmode="tel" placeholder="01012345678" value="${esc(e.ph||'')}"><label>نص الرسالة</label><textarea id="sm" rows="5" oninput="$('#sc').textContent=this.value.length" placeholder="اكتب الرسالة هنا..."></textarea><div class="mu" style="margin:-8px 0 10px">عدد الأحرف: <span id="sc">0</span></div>
+<label style="display:flex;gap:8px;align-items:center;font-weight:400"><input id="sk" type="checkbox" style="width:auto;margin:0" ${e.ph?'':'checked'}> حفظ الرقم في ملف الموظف</label><div class="er" id="er" style="margin-top:8px"></div>
+<p class="mu" style="margin-top:0">${SMS_GATEWAY?'سيتم الإرسال عبر بوابة SMS المُعدّة.':'سيُفتح تطبيق الرسائل في هاتفك لتراجع الرسالة وترسلها بنفسك. على الكمبيوتر انسخ الرسالة وأرسلها من هاتفك.'}</p>
+<div class="row"><button class="sec bt f" id="sb" onclick="doSms('${i}')">${ic('msg')} إرسال SMS</button><button class="f" onclick="navigator.clipboard.writeText($('#sm').value).then(()=>toast('تم نسخ الرسالة'))">${ic('copy')} نسخ</button><button class="f" onclick="modal()">إلغاء</button></div>`);$('#sm').focus()}
+async function doSms(i){const e=B().e.find(x=>x.id==i),raw=$('#sp').value.trim(),to=nP(raw),msg=$('#sm').value.trim(),er=m=>$('#er').textContent=m;er('');
+if(!raw)return er('لا يوجد رقم موبايل. أدخل رقم الموظف أولاً.');if(!to)return er('رقم الموبايل غير صالح. مثال: 01012345678 أو +201012345678');if(!msg)return er('اكتب نص الرسالة قبل الإرسال.');
+if($('#sk').checked&&raw!=e.ph){e.ph=raw;e.t=Date.now();sv()}
+try{if(SMS_GATEWAY){$('#sb').disabled=true;const r=await fetch(SMS_GATEWAY,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({to,message:msg})});if(!r.ok)throw new Error('HTTP '+r.status);modal();R();toast('أُرسلت الرسالة عبر البوابة إلى '+to)}
+else{location.href='sms:'+to+'?&body='+encodeURIComponent(msg);modal();R();toast('فُتح تطبيق الرسائل. لم تُرسل الرسالة بعد، راجعها واضغط إرسال داخل التطبيق.')}}
+catch(x){const b=$('#sb');if(b)b.disabled=false;er('تعذّر الإرسال عبر البوابة. تحقق من الاتصال أو إعدادات الخادم ('+x.message+')')}}
+function cfg(){modal(`<h3 style="margin-top:0">الإعدادات</h3><label>رابط قاعدة بيانات Firebase</label><input id="cu" dir="ltr" value="${esc(S.cfg.url)}" placeholder="https://xxxx.firebaseio.com"><label>كود المزامنة (نفس الكود عند كل المستخدمين)</label><input id="cc" dir="ltr" value="${esc(S.cfg.code)}"><div class="row"><button class="pr f" onclick="S.cfg={url:$('#cu').value.trim().replace(/\\/$/,''),code:$('#cc').value.trim()};sv();modal();R()">حفظ</button><button class="f" onclick="modal()">إغلاق</button></div><button class="w bt" style="width:100%;margin-top:10px" onclick="bk()">${ic('dl')} تنزيل نسخة احتياطية من البيانات</button>`)}
+function bk(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='we-obour1-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click()}
+function merge(a,b){if(!b||!b.br)return a;a.br.forEach(br=>{const rb=(b.br.find(x=>x.id==br.id)||b.br.find(x=>OB.test(x.name))||{e:[]}).e,m={};
+[...br.e,...rb].forEach(e=>{const o=m[e.id];if(!o){m[e.id]=e;return}const n=e.t>o.t?e:o,old=n===e?o:e,d={...old.d,...n.d};
+for(const k in old.d)if(n.d[k]&&old.d[k][1]>n.d[k][1])d[k]=old.d[k];m[e.id]={...n,d}});br.e=Object.values(m)});return a}
+async function sync(){const st=$('#st'),{url,code}=S.cfg;if(!url||!code){st.textContent='اضبط إعدادات المزامنة أولاً من زر الإعدادات.';return}
+st.textContent='جاري المزامنة...';try{const u=`${url}/we_${code}.json`,r=await (await fetch(u)).json();S=merge(S,r);
+await fetch(u,{method:'PUT',body:JSON.stringify({br:S.br})});sv();R();$('#st').textContent='تمت المزامنة '+new Date().toLocaleTimeString('ar-EG')}catch(e){st.textContent='فشلت المزامنة، تأكد من الإنترنت والإعدادات.'}}
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+R();
+</script></body></html>
